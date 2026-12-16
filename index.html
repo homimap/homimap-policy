@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomiMap - منصتك العقارية على الخريطة</title>
+    <meta name="description" content="اكتشف العقارات والمشاريع السكنية للبيع والإيجار بسهولة على الخريطة مع تطبيق HomiMap.">
+    <style>
+        :root {
+            --primary: #123B32;
+            --primary-light: #1c574a;
+            --bg: #f7f9f8;
+            --text: #1f2937;
+            --muted: #6b7280;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: #fff;
+            text-align: center;
+            padding: 70px 20px 80px;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+        }
+        header h1 {
+            font-size: 2.6rem;
+            margin-bottom: 14px;
+            letter-spacing: -0.5px;
+        }
+        header p {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            font-size: 1.15rem;
+            color: #e5e7eb;
+        }
+        .cta-btn {
+            display: inline-block;
+            background-color: #fff;
+            color: var(--primary);
+            font-weight: bold;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 12px;
+            font-size: 1.05rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transition: transform 0.2s;
+        }
+        .cta-btn:hover { transform: translateY(-2px); }
+        .container {
+            max-width: 1000px;
+            margin: -40px auto 60px;
+            padding: 0 20px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            padding: 28px 24px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            border: 1px solid #eef2f0;
+        }
+        .card-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+        .card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+        footer {
+            background: #fff;
+            border-top: 1px solid #e5e7eb;
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+        .footer-links {
+            margin-bottom: 12px;
+        }
+        .footer-links a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 600;
+        }
+        .footer-links a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="badge">تطبيق العقارات الذكي</div>
+        <h1>HomiMap</h1>
+        <p>استكشف العقارات المعروضة للبيع والإيجار والمشاريع السكنية قيد الإنشاء مباشرة على الخريطة التفاعلية وبكل سهولة.</p>
+        <a href="#download" class="cta-btn">قريبًا على Google Play</a>
+    </header>
+
+    <main class="container">
+        <div class="features">
+            <div class="card">
+                <div class="card-icon">🗺️</div>
+                <h3>بحث تفاعلي على الخريطة</h3>
+                <p>تصفح المنازل، الشقق، والمكاتب التجارية حسب المحافظة والحي والشارع بدقة عالية على الخريطة.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🏢</div>
+                <h3>مشاريع التطوير العقاري</h3>
+                <p>تابع أحدث المشاريع السكنية والتجارية ونسب الإنجاز المحدثة مباشرة من شركات التطوير العقاري.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📞</div>
+                <h3>تواصل مباشر وسريع</h3>
+                <p>تواصل مع المكاتب العقارية والمعلنين مباشرة عبر الهاتف، واتساب، أو المحادثة الفورية داخل التطبيق.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="privacy.html">سياسة الخصوصية</a>
+            <a href="delete-account.html">حذف الحساب والبيانات</a>
+            <a href="mailto:support@homimap.app">تواصل معنا</a>
+        </div>
+        <p>© 2026 HomiMap. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
